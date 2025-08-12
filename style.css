@@ -1,0 +1,434 @@
+header.masthead {
+    padding-top: 10rem;
+    padding-bottom: calc(10rem - 72px);
+	background-image: linear-gradient(rgba(255,255,255,0.75),rgba(255,255,255,0.75)),url('GB.png') ;
+	
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+  }
+  
+  header.masthead h1 {
+    font-size: 2.25rem;
+  }
+  
+  @media (min-width: 992px) {
+    header.masthead {
+      height: 100vh;
+      min-height: 40rem;
+      padding-top: 72px;
+      padding-bottom: 0;
+    }
+    header.masthead p {
+      font-size: 1.15rem;
+    }
+    header.masthead h1 {
+      font-size: 3rem;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    header.masthead h1 {
+      font-size: 3.5rem;
+    }
+  }
+
+  .page-section {
+    padding: 8rem 0;
+    
+  }
+
+  hr.divider {
+    max-width: 3.25rem;
+    border-width: 0.2rem;
+    border-color:black;
+  }
+
+  #button {
+	margin: 6% auto; 
+	width: 300px; 
+	text-align:center; 
+	
+}
+#button2 {
+	margin: 7% auto; 
+	width: 300px; 
+	text-align:center;
+	
+}
+#button a {
+	width: 100px;
+	height: 20px;
+	vertical-align: middle;
+	background-color: #31b6a1;
+	color: #fff;
+	text-decoration: none;
+	padding: 5px;
+	border-radius: 5px;
+	border: 1px solid transparent;
+}
+#button a  :hover{
+	background-color:#1e9280;
+}
+#button2 a {
+	width: 100px;
+	height: 20px;
+	vertical-align: middle;
+	background-color: #31b6a1;
+	color: #fff;
+	text-decoration: none;
+	padding-right: 5px;
+	border-radius: 5px;
+    border: 1px solid transparent;
+    
+}
+#button1 a {
+	width: 300px;
+	height: 20px;
+	vertical-align: middle;
+	background-color: #31b6a1;
+	color: #fff;
+	text-decoration: none;
+	padding: 10px;
+	border-radius: 5px;
+	border: 1px solid transparent;
+}
+#button2 a  :hover{
+	background-color:#1e9280;
+}
+#button1 a  :hover{
+	background-color:#1e9280;
+}
+/* Jendela Pop Up */
+#popup {
+	width: 100%;
+	height: 100%;
+	position: fixed;
+	background: rgba(0,0,0,.7);
+	top: 0;
+	left: 0;
+	z-index: 9999;
+	visibility: hidden;
+}
+
+#popup1 {
+	width: 100%;
+	height: 100%;
+	position: fixed;
+	background: rgba(0,0,0,.7);
+	top: 0;
+	left: 0;
+	z-index: 9999;
+	visibility: hidden;
+}
+
+#popup2 {
+	width: 100%;
+	height: 100%;
+	position: fixed;
+	background: rgba(0,0,0,.7);
+	top: 0;
+	left: 0;
+	z-index: 9999;
+	visibility: hidden;
+}
+
+.window {
+	width: 400px;
+	height: 400px;
+	background: #fff;
+	border-radius: 10px;
+	position: relative;
+	padding: 10px;
+	text-align: justify;
+	margin: 15% auto;
+}
+.window h2 {
+	margin: 30px 0 0 0;
+}
+/* Button Close */
+.close-button {
+	line-height: 23px;
+	background: cornflowerblue;
+	border-radius: 50%;
+	border: 3px solid #fff;
+	display: block;
+	text-align: center;
+	color: #fff;
+	text-decoration: none;
+	position: absolute;
+	top: -10px;
+	right: -10px;	
+}
+
+/* Memunculkan Jendela Pop Up*/
+#popup:target {
+	visibility: visible;
+}
+
+#popup1:target {
+	visibility: visible;
+}
+
+#popup2:target {
+	visibility: visible;
+}
+
+
+#portfolio .container-fluid {
+	max-width: 1920px;
+  }
+  
+  #portfolio .container-fluid .portfolio-box {
+	position: relative;
+	display: block;
+  }
+  
+  #portfolio .container-fluid .portfolio-box .portfolio-box-caption {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	bottom: 0;
+	text-align: center;
+	opacity: 0;
+	color: #fff;
+	background: rgba(244, 98, 58, 0.9);
+	transition: opacity 0.25s ease;
+	text-align: center;
+  }
+  
+  #portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-category {
+	font-family: "Merriweather Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+	font-size: 0.85rem;
+	font-weight: 600;
+	text-transform: uppercase;
+  }
+  
+  #portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-name {
+	font-size: 1.2rem;
+  }
+  
+  #portfolio .container-fluid .portfolio-box:hover .portfolio-box-caption {
+	opacity: 1;
+  }
+  
+
+  * {
+	box-sizing: border-box;
+  }
+  
+  input[type=text], select, textarea {
+	width: 100%;
+	padding: 12px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	resize: vertical;
+  }
+  input[type=submit] {
+	background-color: #31b6a1;
+	color: white;
+	padding: 12px 20px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	float: right;
+	margin:2%;
+  }
+  
+  input[type=submit]:hover {
+	background-color:#1e9280;
+  }
+  
+  .boxx {
+	
+	border-radius: 5px;
+	margin: 2%;
+	float: left;
+  }
+  .maps{
+	
+	 float: right;
+  }
+  
+  .col-75 {
+	float: left;
+	width: 100%;
+	margin-top: 4px;
+  }
+  
+  /* Clear floats after the columns */
+  .row:after {
+	content: "";
+	display: table;
+	clear: both;
+  }
+  
+  /* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
+  @media screen and (max-width: 600px) {
+	.col-25, .col-75, input[type=submit] {
+	  width: 100%;
+	  margin-top: 0;
+	}
+  }
+
+
+  .row:after {
+	content: "";
+	display: table;
+	clear: both;
+  }
+  
+  .column {
+	float: left;
+	width: 50%;
+	padding: 1px 2px;
+  }
+  
+  /* The Modal (background) */
+  .modal {
+	display: none;
+	position: fixed;
+	z-index: 1;
+	padding-top: 100px;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	overflow: auto;
+	background-color: black;
+  }
+  
+  /* Modal Content */
+  .modal-content {
+	position: relative;
+	background-color: #fefefe;
+	margin: auto;
+	padding: 0;
+	width: 90%;
+	max-width: 1200px;
+  }
+  
+  /* The Close Button */
+  .close {
+	color: white;
+	position: absolute;
+	top: 10px;
+	right: 25px;
+	font-size: 35px;
+	font-weight: bold;
+  }
+  
+  .close:hover,
+  .close:focus {
+	color: #999;
+	text-decoration: none;
+	cursor: pointer;
+  }
+
+
+  .footer {
+	padding-top: 5rem;
+	padding-bottom: 5rem;
+	background-color: #2c3e50;
+	color: #fff;
+  }
+  
+  .copyright {
+	background-color: #1a252f;
+  }
+  
+
+  #galery .container-fluid {
+	max-width: 1920px;
+  }
+  
+  #galery .container-fluid .galery-box {
+	position: relative;
+	display: block;
+  }
+  
+  #galery .container-fluid .galery-box .galery-box-caption {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	bottom: 0;
+	text-align: center;
+	opacity: 0;
+	color: #fff;
+	background:#a8a8a8;
+	transition: opacity 0.25s ease;
+	text-align: center;
+  }
+  
+  #galery .container-fluid .galery-box .galery-box-caption .project-category {
+	font-family: "Merriweather Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+	font-size: 0.85rem;
+	font-weight: 600;
+	text-transform: uppercase;
+  }
+  
+  #galery .container-fluid .galery-box .galery-box-caption .project-name {
+	font-size: 1.2rem;
+  }
+  
+  #galery .container-fluid .galery-box:hover .galery-box-caption {
+	opacity: 1;
+  }
+  
+  .mySlides {
+	display:none;
+	}
+
+
+	#renungan .container-fluid {
+		max-width: 1920px;
+	  }
+	  
+	  #renungan .container-fluid .renungan-box {
+		position: relative;
+		display: block;
+	  }
+	  
+	  #renungan .container-fluid .renungan-box .renungan-box-caption {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-direction: column;
+		width: 100%;
+		height: 100%;
+		position: absolute;
+		bottom: 0;
+		text-align: center;
+		opacity: 0;
+		color: #fff;
+		background:#a8a8a8;
+		transition: opacity 0.25s ease;
+		text-align: center;
+	  }
+	  
+	  #renungan .container-fluid .renungan-box .renungan-box-caption .project-category {
+		font-family: "Merriweather Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+		font-size: 0.85rem;
+		font-weight: 600;
+		text-transform: uppercase;
+	  }
+	  
+	  #renungan .container-fluid .renungan-box .renungan-box-caption .project-name {
+		font-size: 1.2rem;
+	  }
+	  
+	  #renungan .container-fluid .renungan-box:hover .renungan-box-caption {
+		opacity: 1;
+	  }
+	  
+	
+	
